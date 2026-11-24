@@ -16,7 +16,7 @@ make BR2_EXTERNAL=/work/acs <config>
 The `<config>` can be one of:
 
 - [`a10_bc1077_defconfig`](board/a10-bc1077/README.md) - BC1077 (MID06N/Inet1/Protab2XXL)
-- [`exynos4412_i9300_smdk_defconfig`](board/exynos4412-i9300/README.md) - Samsung Galaxy S3 (GT-I9300)
+- [`exynos4412_samsung_i9300_smdk_defconfig`](board/exynos4412-samsung-i9300/README.md) - Samsung Galaxy S3 (GT-I9300)
 - [`h3_banana_pi_m2_plus_defconfig`](board/h3-banana-pi-m2-plus/README.md) - Banana Pi M2+
 - [`h3_fingbox_v1_defconfig`](board/h3-fingbox-v1/README.md) - Fingbox v1
 - [`rk2926_tac_70072_defconfig`](board/rk2926-tac-70072/README.md) - Denver TAC-70072 Rockchip RK2926 Tablet
