@@ -22,7 +22,7 @@ The `<config>` can be one of:
 - [`meson_s905w_alfawise_s95_defconfig`](board/meson-s905w-alfawise-s95/README.md) - Alfawise S95 Amlogic S905W Set-top box
 - [`meson_s912_h96_pro_plus_defconfig`](board/meson-s912-h96-pro-plus/README.md) - H96 Pro+ Amlogic S912 Set-top box
 - [`rk2926_tac_70072_defconfig`](board/rk2926-tac-70072/README.md) - Denver TAC-70072 Rockchip RK2926 Tablet
-- [`u8500_golden_defconfig`](board/u8500-golden/README.md) - Samsung Galaxy S3 mini (GT-I8190N)
+- [`ste_ux500_samsung_golden_defconfig`](board/ste-ux500-samsung-golden/README.md) - Samsung Galaxy S3 mini (GT-I8190N)
 
 3. Run `make all` to compile all packages. Also, make sure to run `make clean` before configuring a different target.
 4. Go to the chosen board's README file to follow the installation guide.
