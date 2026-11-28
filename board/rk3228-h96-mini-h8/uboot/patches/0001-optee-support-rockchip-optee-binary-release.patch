@@ -1,0 +1,31 @@
+From c48c451b1fc04c0bf902d9c6bbdbe60c93b8383b Mon Sep 17 00:00:00 2001
+From: Kever Yang <kever.yang@rock-chips.com>
+Date: Fri, 29 Mar 2019 19:21:49 +0800
+Subject: [PATCH] optee: support rockchip optee binary release
+
+Rockchip provide tee binary release in 'rkbin' repository:
+https://github.com/rockchip-linux/rkbin
+For some historical reason, rockchip optee binary is using
+'r1' instead of 'lr' as U-Boot entry.
+
+Signed-off-by: Kever Yang <kever.yang@rock-chips.com>
+---
+ common/spl/spl_optee.S | 3 +++
+ 1 file changed, 3 insertions(+)
+
+diff --git a/common/spl/spl_optee.S b/common/spl/spl_optee.S
+index a269904d..7c2fe4d7 100644
+--- a/common/spl/spl_optee.S
++++ b/common/spl/spl_optee.S
+@@ -8,5 +8,8 @@
+ 
+ ENTRY(spl_optee_entry)
+ 	ldr lr, =CONFIG_TEXT_BASE
++#ifdef CONFIG_ARCH_ROCKCHIP
++	ldr r1, =CONFIG_TEXT_BASE
++#endif
+ 	mov pc, r3
+ ENDPROC(spl_optee_entry)
+-- 
+2.56.1
+

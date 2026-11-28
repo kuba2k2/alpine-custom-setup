@@ -1,0 +1,8 @@
+/dts-v1/;
+
+#include "../../../dts/upstream/src/arm/rockchip/rk322x.dtsi"
+#include "rk3229-evb-u-boot.dtsi"
+
+&sdmmc {
+	bootph-all;
+};

@@ -19,6 +19,7 @@ The `<config>` can be one of:
 - [`meson_s905w_alfawise_s95_defconfig`](board/meson-s905w-alfawise-s95/README.md) - Alfawise S95 Amlogic S905W Set-top box
 - [`meson_s912_h96_pro_plus_defconfig`](board/meson-s912-h96-pro-plus/README.md) - H96 Pro+ Amlogic S912 Set-top box
 - [`rk2926_tac_70072_defconfig`](board/rk2926-tac-70072/README.md) - Denver TAC-70072 Rockchip RK2926 Tablet
+- [`rk3228_h96_mini_h8_defconfig`](board/rk3228-h96-mini-h8/README.md) - H96 Mini H8 Rockchip RK3228A Set-top box
 - [`ste_ux500_samsung_golden_defconfig`](board/ste-ux500-samsung-golden/README.md) - Samsung Galaxy S3 mini (GT-I8190N)
 - [`sun4i_a10_bc1077_defconfig`](board/sun4i-a10-bc1077/README.md) - BC1077 (MID06N/Inet1/Protab2XXL)
 - [`sun8i_h3_bananapi_m2_plus_defconfig`](board/sun8i-h3-bananapi-m2-plus/README.md) - Banana Pi M2+

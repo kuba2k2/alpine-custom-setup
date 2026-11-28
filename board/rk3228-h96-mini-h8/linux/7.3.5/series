@@ -1,0 +1,6 @@
+../patches/0002-rockchip-from-list.patch
+../patches/1000-rockchip-fixes.patch
+../patches/4001-fix-ddr-clock-gate-add-SIP-v2-calls.patch
+../patches/4003-add-ddr-clock-and-SIP-related-constant.patch
+../patches/4003-extend-rockchip-dfi-driver.patch
+../patches/4004-add-dmc-driver.patch
