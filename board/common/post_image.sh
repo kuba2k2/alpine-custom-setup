@@ -77,7 +77,10 @@ fi
 
 #
 
-if [ -f "${BINARIES_DIR}/u-boot-dtb.img" ]; then
+if [ -f "${BINARIES_DIR}/u-boot.itb" ]; then
+	MESSAGE "Copying U-Boot FIT (itb)"
+	cp "${BINARIES_DIR}/u-boot.itb" "${BOOTFS_DIR}/"
+elif [ -f "${BINARIES_DIR}/u-boot-dtb.img" ]; then
 	MESSAGE "Copying U-Boot with DTB (img)"
 	cp "${BINARIES_DIR}/u-boot-dtb.img" "${BOOTFS_DIR}/"
 elif [ -f "${BINARIES_DIR}/u-boot-dtb.bin" ]; then

@@ -26,7 +26,7 @@ passwd -l root
 #passwd -d root
 
 # replace busybox
-apk add util-linux usbutils coreutils binutils findutils grep iproute2 wget less diffutils blkid musl-locales tar
+apk add util-linux usbutils coreutils binutils findutils grep iproute2 wget less diffutils blkid musl-locales tar cpio
 # add vim
 apk add vim
 # install curl

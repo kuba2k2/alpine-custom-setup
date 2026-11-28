@@ -13,8 +13,8 @@ Provided that you have already created and formatted an EXT4 partition labelled 
 # - don't store configs
 # - don't use apk cache
 setup-alpine
-# install real blkid
-apk add blkid
+# install real blkid and tar
+apk add blkid tar
 # create a mountpoint, mount the root volume
 mkdir -p /mnt/root
 mount `blkid -L rootfs` /mnt/root
@@ -28,4 +28,7 @@ cp -R /lib/modules/`uname -r` /mnt/root/lib/modules/
 # copy extra firmware files
 mkdir -p /mnt/root/lib/firmware/
 cp -Rn /lib/firmware/* /mnt/root/lib/firmware/
+# extract apkovl to new root volume
+# --skip-old-files needs real tar
+tar -C /mnt/root --skip-old-files --exclude "etc/runlevels/*" -xavf /media/*/alpine.apkovl.tar.gz
 ```
